@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "64062099268",
+    "project_id": "resepkel3",
+    "storage_bucket": "resepkel3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64062099268:android:e6b7d1b09c4e5465cc5111",
+        "android_client_info": {
+          "package_name": "com.example.resep_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQlxOjyPp32bGA5GmjEvk2EGu6pA6dVHQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64062099268:android:dff785a8ba3df5c2cc5111",
+        "android_client_info": {
+          "package_name": "com.example.resep_app_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQlxOjyPp32bGA5GmjEvk2EGu6pA6dVHQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

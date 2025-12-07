@@ -1,0 +1,6 @@
+<!-- res/drawable/edittext_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#d3d3d3d3"/> <!-- Warna abu-abu dengan transparansi -->
+    <corners android:radius="100dp"/> <!-- Untuk sudut yang melengkung -->
+</shape>
